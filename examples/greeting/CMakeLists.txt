@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.24)
+project(greeting LANGUAGES CXX)
+add_library(greeting STATIC greeting.cpp)
+target_include_directories(greeting PUBLIC include)
+add_library(greeting::greeting ALIAS greeting)
