@@ -8,11 +8,13 @@ I like writing C++. Installing a library and then digging through its docs to fi
 
 ## Install
 
-Install Xcode Command Line Tools with `xcode-select --install` if needed. Then install blabla and its CMake dependency through Homebrew:
+### Homebrew
 
 ```sh
 brew install niklasxi/tap/blabla
 ```
+
+Homebrew installs CMake alongside blabla. To compile C++ projects, install the Xcode Command Line Tools with `xcode-select --install` if needed.
 
 ### Manual installation
 
