@@ -2,6 +2,10 @@
 
 Install C++ libraries in a macOS project and use their headers immediately. blabla creates a CMake project, resolves packages through a public registry, and links their CMake targets into your executable.
 
+## Why I built blabla
+
+I like writing C++. Installing a library and then digging through its docs to figure out what to put in `target_link_libraries` sucks. I wanted to type `blabla install raylib`, add `#include <raylib.h>`, and open a window. I built blabla so anyone can get that same experience with a library they publish.
+
 ## Install
 
 You need Xcode Command Line Tools (`xcode-select --install`) and CMake 3.24 or newer. With Homebrew, use `brew install cmake`.
