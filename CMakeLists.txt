@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.24)
+project(blabla VERSION 0.1.0 LANGUAGES CXX)
+if(NOT APPLE)
+  message(FATAL_ERROR "blabla currently supports macOS")
+endif()
+include(FetchContent)
+FetchContent_Declare(tomlplusplus
+  URL https://codeload.github.com/marzer/tomlplusplus/tar.gz/refs/tags/v3.4.0
+  URL_HASH SHA256=8517f65938a4faae9ccf8ebb36631a38c1cadfb5efa85d9a72e15b9e97d25155)
+FetchContent_MakeAvailable(tomlplusplus)
+add_executable(blabla src/main.cpp src/runtime.cpp src/registry.cpp src/project.cpp)
+target_compile_features(blabla PRIVATE cxx_std_17)
+target_compile_options(blabla PRIVATE -Wall -Wextra -Wpedantic)
+target_include_directories(blabla PRIVATE include)
+target_link_libraries(blabla PRIVATE tomlplusplus::tomlplusplus)
+install(TARGETS blabla RUNTIME DESTINATION bin)
