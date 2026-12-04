@@ -8,7 +8,15 @@ I like writing C++. Installing a library and then digging through its docs to fi
 
 ## Install
 
-You need Xcode Command Line Tools (`xcode-select --install`) and CMake 3.24 or newer. With Homebrew, use `brew install cmake`.
+Install Xcode Command Line Tools with `xcode-select --install` if needed. Then install blabla and its CMake dependency through Homebrew:
+
+```sh
+brew install niklasxi/tap/blabla
+```
+
+### Manual installation
+
+For a manual install, make sure CMake 3.24 or newer is on your PATH.
 
 Download the universal macOS binary (Apple silicon and Intel, macOS 13+) into a temporary directory, verify the release checksum, and install it for your account:
 
